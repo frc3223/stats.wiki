@@ -1,5 +1,8 @@
 Welcome to the stats wiki!
 
+stats is 3223's scouting application. It is an offline web application with some support for manual data export/import, and can scout the following games:
+* FIRST POWER UP
+
 # Persistence 
 This app uses indexedDB to store data. Currently, there is no server backend for automated sync, so there is risk of data loss if persistent storage isn't enabled. To check whether it is, look for `persistence: true` at the bottom of any page in the app.
 
@@ -15,6 +18,9 @@ Chrome will not allow the app to enable persistent storage unless:
 at least according to https://developers.google.com/web/updates/2016/06/persistent-storage
 
 in practice, bookmarking it seems to be sufficient on desktop with chrome 67
+
+## Firefox
+will prompt you to grant a permission
 
 # Google Drive integration
 Requires popups to be allowed
