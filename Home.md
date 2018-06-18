@@ -1,9 +1,9 @@
 Welcome to the stats wiki!
 
-stats is 3223's scouting application. It is an offline web application with some support for manual data export/import, and can scout the following games:
+stats is 3223's scouting application. It is an offline web application with some support for manual data export/import, and can be used to scout the following games:
 * FIRST POWER UP
 
-This app does not work in IE11 or MS Edge.
+This app does not work in IE11 or MS Edge because they lack [indexeddb compound keys](https://developer.microsoft.com/en-us/microsoft-edge/platform/status/indexeddbarraysandmultientrysupport/).
 
 # Persistence 
 This app uses indexedDB to store data. Currently, there is no server backend for automated sync, so there is risk of data loss if persistent storage isn't enabled. To check whether it is, look for `persistence: true` at the bottom of any page in the app.
